@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sri Venkateswara Barbending | Bangalore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HERO SECTION */
+        header {
+            background: url('R.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            top:0;
+            left:0;
+            right:0;
+            bottom:0;
+            background: rgba(0,0,0,0.6);
+        }
+
+        header .hero-content {
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {opacity:0; transform: translateY(30px);}
+            to {opacity:1; transform: translateY(0);}
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* SERVICES */
+        .services {
+            background-color: #f4f4f4;
+        }
+
+        .services p {
+            background: white;
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        /* GALLERY */
+        .gallery img {
+            width: 300px;
+            margin: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* BUTTON */
+        .btn {
+            background-color: #f39c12;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* CONTACT */
+        .contact-form input,
+        .contact-form textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        footer {
+            background-color: #1f2d3a;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* MOBILE */
+        @media (max-width: 600px) {
+            .gallery img {
+                width: 90%;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/917795187237" target="_blank" 
+style="position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:15px 18px;border-radius:50%;
+font-size:20px;text-decoration:none;">
+💬
+</a>
+
+<header>
+    <div class="hero-content">
+        <h1>SRI VENKATESWARA BARBENDING</h1>
+        <p>Professional Steel Reinforcement & Bar Bending Contractors – Bangalore</p>
+        <a href="tel:7795187237">
+            <button class="btn">Call Now</button>
+        </a>
+    </div>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section>
+    <h2>Welcome</h2>
+    <p>We provide high-quality bar bending and steel reinforcement services for residential, commercial and industrial construction projects.</p>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <p>✔ Column Reinforcement</p>
+    <p>✔ Beam Steel Work</p>
+    <p>✔ Slab Reinforcement</p>
+    <p>✔ Footing Bar Bending</p>
+    <p>✔ On-site Steel Fixing</p>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Our Projects</h2>
+    <img src="d12045d4-47dc-4717-9523-2551787a1a20.jpg">
+    <img src="bd2f6c54-6c8e-4ed7-bc0e-e590b0534170.jpg">
+    <img src="ad5388b4-f851-4b8f-b2c7-580c3c25d43e.jpg">
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 7795187237 / 9986268435</p>
+    <p>📍 Bangalore, Karnataka</p>
+    <p>✉ harshaharshu9986@gmail.com</p>
+
+    <div class="contact-form">
+        <h3>Send Message</h3>
+        <form onsubmit="sendToWhatsApp(); return false;">
+            <input type="text" id="name" placeholder="Your Name" required><br>
+            <input type="text" id="message" placeholder="Your Message" required><br>
+            <button type="submit" class="btn">Send via WhatsApp</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sri Venkateswara Barbending | Bangalore | All Rights Reserved
+</footer>
+
+<script>
+function sendToWhatsApp() {
+    var name = document.getElementById("name").value;
+    var message = document.getElementById("message").value;
+
+    var url = "https://wa.me/917795187237?text="
+        + "Name: " + name + "%0a"
+        + "Message: " + message;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
